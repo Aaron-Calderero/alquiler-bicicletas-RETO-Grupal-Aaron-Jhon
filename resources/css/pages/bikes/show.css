@@ -7,6 +7,7 @@
     color: var(--md-sys-color-on-surface);
     border-radius: var(--border-radius);
     border: 1px solid var(--md-sys-color-outline);
+    box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.318);
 }
 
 .product-detail__media {
@@ -46,6 +47,11 @@
     width: 95%;
     background-color: var(--md-sys-color-primary);
     border-radius: var(--border-radius);
+}
+
+.product-detail__price {
+    color: var(--md-sys-color-primary);
+    font-weight: bold;
 }
 
 .product-detail__button:hover {
