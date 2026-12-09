@@ -52,6 +52,12 @@
     color: var(--md-sys-color-on-surface);
 }
 
+.bike-section__title {
+    margin-left: var(--spacing-lg);
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
 .bike-card__model,
 .bike-card__status {
     font-weight: bold;
@@ -71,6 +77,7 @@
 
 .bike-card__price {
     color: var(--md-sys-color-primary);
+    font-weight: bold;
 }
 
 .bike-card__button {
@@ -91,9 +98,13 @@
 
 .bike-section__controls {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 1rem;
+    align-items: center;
+    gap: 0.75rem;
     margin-bottom: 1.5rem;
+    width: 95%;
+    margin: var(--spacing-md) auto;
 }
 
 .bike-section__select {
@@ -102,6 +113,26 @@
     background-color: var(--md-sys-color-primary);
     color: var(--md-sys-color-on-primary);
     font-weight: bold;
+}
+
+.bike-section__checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    white-space: nowrap;
+    padding: .45rem 1rem;
+    border-radius: var(--border-radius);
+    border: 1.5px solid var(--md-sys-color-outline);
+    background-color: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    font-weight: bold;
+    font-size: 0.90rem;
+    transition: background-color .2s ease, color .2 ease;
+}
+
+.bike-section__checkbox:hover {
+    background-color: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
 }
 
 .bike-card--hidden,
@@ -114,14 +145,32 @@
     color: var(--md-sys-color-on-error);
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 
-@media (max-width: 996px) {
+
+@media (max-width: 1026px) {
     .bike-grid {
         grid-template-columns: 1fr 1fr;
     }
+    .bike-section__select,
+    .bike-section__checkbox {
+        flex: 1 1 100%;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 650px) {
     .bike-grid {
         grid-template-columns: 1fr;
     }
